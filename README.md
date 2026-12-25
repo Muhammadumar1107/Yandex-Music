@@ -1,16 +1,92 @@
-# React + Vite
+# 🎵 Yandex Music — React Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern music streaming website inspired by Yandex Music, built with React and Vite.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🎧 Modern dark UI design
+- 🔍 Search songs by title and artist
+- ▶️ Play and pause music
+- ⏭️ Next and previous tracks
+- ❤️ Add songs to favorites
+- 🎼 Music playlists
+- 🎚️ Volume control
+- ⏱️ Music progress bar
+- 📱 Responsive design
+- 🎨 Red and black theme
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript (JSX)
+- CSS3
+- HTML5 Audio
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+music-app/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the project:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Go to the project folder:
+
+```bash
+cd music-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+## 🎵 Music Player
+
+The website includes:
+- Song selection
+- Play / Pause
+- Previous / Next
+- Volume adjustment
+- Progress control
+- Favorite songs
+
+**Note:** This is a demo project. Audio files use sample MP3 sources.
+
+## 🎨 Design
+
+- Dark background
+- Red accent colors
+- Modern cards
+- Smooth hover effects
+- Responsive layout
+
+## 👨‍💻 Author
+
+Created with React + Vite.
+
+---
+
+⭐ If you like this project, give it a star!
